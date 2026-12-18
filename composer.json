@@ -1,16 +1,34 @@
 {
-    "name": "wizhou/kirby3-audiotag",
-    "description": "Kirbytag to create an HTML5 <audio> tag with audio files.",
+    "name": "splorp/kirby-audio-tag",
+    "description": "A kirbytag for HTML5 audio elements",
+	"keywords": ["kirby", "kirby-cms", "kirby-plugin", "kirbytag", "audio"],
+	"homepage": "https://github.com/splorp/kirby-audio-tag",
     "type": "kirby-plugin",
     "version": "1.0.0",
     "license": "MIT",
     "authors": [
-    {
-        "name": "wizhou",
-        "email": "coucou@romaingoetz.fr"
-    }
+		{
+			"name": "Grant Hutchinson",
+			"email": "grant@splorp.com"
+			"homepage": "https://splorp.com/"
+		},
+		{
+			"name": "Romain Goetz",
+			"email": "coucou@romaingoetz.fr"
+			"homepage": "https://github.com/wizhou"
+		}
     ],
+	"support": {
+		"docs": "https://github.com/splorp/kirby-audio-tag/blob/master/readme.md",
+		"source": "https://github.com/splorp/kirby-audio-tag"
+	},
     "require": {
         "getkirby/composer-installer": "^1.1"
-    }
+    },
+	"extra": {
+		"installer-name": "audio-tag",
+		"kirby": {
+			"compatible": "^3.0 || ^4.0 || ^5.0"
+		}
+	}
 }
